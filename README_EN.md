@@ -55,36 +55,85 @@ Current work includes:
 
 ## Selected screens
 
-This gallery matches the images published on the [VOLT website](https://volt-os.web.app/#aktualnosci).
-It was synchronised on 8 October 2026 with the public update dated 28 September 2026.
+Real screenshots captured on October 24, 2026: seven views on desktop (1440×900) and mobile (390×844).
+
+The same views are available on the [VOLT website](https://volt-os.web.app/#demo). Readings, missing-data markers and cost estimates remain visible.
 
 ### Desktop
 
-#### Home — household energy and selected devices
-![VOLT — Home desktop](assets/screenshots/2026-09/home-desktop.png)
+#### Home
+Monitored power, temperatures and selected devices.
 
-#### Devices — one view of devices in the system
-![VOLT — Devices desktop](assets/screenshots/2026-09/devices-desktop.png)
+![VOLT — Home desktop](assets/screenshots/2026-10-24/home-desktop.png)
 
-#### LIGHT / P3Z — local readings and lamp control
-![VOLT — LIGHT / P3Z desktop](assets/screenshots/2026-09/p3z-desktop.png)
+#### Devices
+Devices in the session, their readings and states.
 
-#### Solar — production, history and installation status
-![VOLT — Solar desktop](assets/screenshots/2026-09/fotowoltaika-desktop.png)
+![VOLT — Devices desktop](assets/screenshots/2026-10-24/devices-desktop.png)
 
-#### HOME ↔ GRID — energy flow and explicit measurement status
-![VOLT — HOME ↔ GRID desktop](assets/screenshots/2026-09/dom-siec-desktop.png)
+#### Solar PV
+Solar production and reading history.
 
-#### Market — tariff, price and energy costs
-![VOLT — Market desktop](assets/screenshots/2026-09/rynek-desktop.png)
+![VOLT — Solar PV desktop](assets/screenshots/2026-10-24/pv-desktop.png)
+
+#### KOSPEL heat pump
+Temperatures and reading history from the manufacturer cloud.
+
+![VOLT — KOSPEL heat pump desktop](assets/screenshots/2026-10-24/kospel-desktop.png)
+
+#### Home ↔ Grid
+ENEA file import for October 6, 2026, with its data period shown.
+
+![VOLT — Home ↔ Grid desktop](assets/screenshots/2026-10-24/grid-desktop.png)
+
+#### Wallet
+Estimated import costs and costs of monitored points.
+
+![VOLT — Wallet desktop](assets/screenshots/2026-10-24/wallet-desktop.png)
+
+#### Market
+The active tariff and energy price components.
+
+![VOLT — Market desktop](assets/screenshots/2026-10-24/market-desktop.png)
 
 ### Mobile
 
-#### Home — the same application on a phone
-<img src="assets/screenshots/2026-09/home-mobile.png" alt="VOLT — Home mobile" width="320">
+#### Home
+Monitored power, temperatures and selected devices.
 
-#### LIGHT / P3Z — lamp control and readings on a phone
-<img src="assets/screenshots/2026-09/p3z-mobile.png" alt="VOLT — LIGHT / P3Z mobile" width="320">
+<img src="assets/screenshots/2026-10-24/home-mobile.png" alt="VOLT — Home mobile" width="320">
+
+#### Devices
+Devices in the session, their readings and states.
+
+<img src="assets/screenshots/2026-10-24/devices-mobile.png" alt="VOLT — Devices mobile" width="320">
+
+#### Solar PV
+Solar production and reading history.
+
+<img src="assets/screenshots/2026-10-24/pv-mobile.png" alt="VOLT — Solar PV mobile" width="320">
+
+#### KOSPEL heat pump
+Temperatures and reading history from the manufacturer cloud.
+
+<img src="assets/screenshots/2026-10-24/kospel-mobile.png" alt="VOLT — KOSPEL heat pump mobile" width="320">
+
+#### Home ↔ Grid
+ENEA file import for October 6, 2026, with its data period shown.
+
+<img src="assets/screenshots/2026-10-24/grid-mobile.png" alt="VOLT — Home ↔ Grid mobile" width="320">
+
+#### Wallet
+Estimated import costs and costs of monitored points.
+
+<img src="assets/screenshots/2026-10-24/wallet-mobile.png" alt="VOLT — Wallet mobile" width="320">
+
+#### Market
+The active tariff and energy price components.
+
+<img src="assets/screenshots/2026-10-24/market-mobile.png" alt="VOLT — Market mobile" width="320">
+
+[Capture notes and image dimensions](assets/screenshots/2026-10-24/README.md).
 
 ## Project status
 

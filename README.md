@@ -53,36 +53,85 @@ Aktualny zakres prac obejmuje m.in.:
 
 ## Wybrane ekrany
 
-Poniższa galeria odpowiada obrazom opublikowanym na [stronie VOLT](https://volt-os.web.app/#aktualnosci).
-Została zsynchronizowana 8 października 2026 z publiczną aktualizacją z 28 września 2026.
+Rzeczywiste screeny z 24 października 2026: siedem widoków na komputerze (1440×900) i telefonie (390×844).
+
+Te same widoki są dostępne na [stronie VOLT](https://volt-os.web.app/#demo). Zachowano rzeczywiste odczyty, oznaczenia braków i oszacowania kosztów.
 
 ### Desktop
 
-#### Home — energia domu i wybrane urządzenia
-![VOLT — Home desktop](assets/screenshots/2026-09/home-desktop.png)
+#### HOME
+Monitorowany pobór, temperatury i wybrane urządzenia.
 
-#### Urządzenia — wspólny widok urządzeń w systemie
-![VOLT — Urządzenia desktop](assets/screenshots/2026-09/devices-desktop.png)
+![VOLT — HOME desktop](assets/screenshots/2026-10-24/home-desktop.png)
 
-#### LIGHT / P3Z — lokalny odczyt i sterowanie lampą
-![VOLT — LIGHT / P3Z desktop](assets/screenshots/2026-09/p3z-desktop.png)
+#### Urządzenia
+Urządzenia dostępne w sesji, ich odczyty i stany.
 
-#### Fotowoltaika — produkcja, historia i stan instalacji
-![VOLT — Fotowoltaika desktop](assets/screenshots/2026-09/fotowoltaika-desktop.png)
+![VOLT — Urządzenia desktop](assets/screenshots/2026-10-24/devices-desktop.png)
 
-#### DOM ↔ SIEĆ — przepływ energii i jawny status pomiaru
-![VOLT — DOM ↔ SIEĆ desktop](assets/screenshots/2026-09/dom-siec-desktop.png)
+#### Panele / Fotowoltaika
+Produkcja i historia odczytów fotowoltaiki.
 
-#### Rynek — taryfa, stawka i koszty energii
-![VOLT — Rynek desktop](assets/screenshots/2026-09/rynek-desktop.png)
+![VOLT — Panele / Fotowoltaika desktop](assets/screenshots/2026-10-24/pv-desktop.png)
+
+#### Pompa KOSPEL
+Temperatury i historia odczytów z chmury producenta.
+
+![VOLT — Pompa KOSPEL desktop](assets/screenshots/2026-10-24/kospel-desktop.png)
+
+#### Dom ↔ Sieć
+Import ENEA za 6 października 2026, z widocznym zakresem danych.
+
+![VOLT — Dom ↔ Sieć desktop](assets/screenshots/2026-10-24/grid-desktop.png)
+
+#### Portfel
+Oszacowanie kosztu importu i koszty monitorowanych punktów.
+
+![VOLT — Portfel desktop](assets/screenshots/2026-10-24/wallet-desktop.png)
+
+#### Rynek
+Aktywna taryfa oraz składniki ceny energii.
+
+![VOLT — Rynek desktop](assets/screenshots/2026-10-24/market-desktop.png)
 
 ### Mobile
 
-#### Home — ta sama aplikacja na telefonie
-<img src="assets/screenshots/2026-09/home-mobile.png" alt="VOLT — Home mobile" width="320">
+#### HOME
+Monitorowany pobór, temperatury i wybrane urządzenia.
 
-#### LIGHT / P3Z — sterowanie i odczyt na telefonie
-<img src="assets/screenshots/2026-09/p3z-mobile.png" alt="VOLT — LIGHT / P3Z mobile" width="320">
+<img src="assets/screenshots/2026-10-24/home-mobile.png" alt="VOLT — HOME mobile" width="320">
+
+#### Urządzenia
+Urządzenia dostępne w sesji, ich odczyty i stany.
+
+<img src="assets/screenshots/2026-10-24/devices-mobile.png" alt="VOLT — Urządzenia mobile" width="320">
+
+#### Panele / Fotowoltaika
+Produkcja i historia odczytów fotowoltaiki.
+
+<img src="assets/screenshots/2026-10-24/pv-mobile.png" alt="VOLT — Panele / Fotowoltaika mobile" width="320">
+
+#### Pompa KOSPEL
+Temperatury i historia odczytów z chmury producenta.
+
+<img src="assets/screenshots/2026-10-24/kospel-mobile.png" alt="VOLT — Pompa KOSPEL mobile" width="320">
+
+#### Dom ↔ Sieć
+Import ENEA za 6 października 2026, z widocznym zakresem danych.
+
+<img src="assets/screenshots/2026-10-24/grid-mobile.png" alt="VOLT — Dom ↔ Sieć mobile" width="320">
+
+#### Portfel
+Oszacowanie kosztu importu i koszty monitorowanych punktów.
+
+<img src="assets/screenshots/2026-10-24/wallet-mobile.png" alt="VOLT — Portfel mobile" width="320">
+
+#### Rynek
+Aktywna taryfa oraz składniki ceny energii.
+
+<img src="assets/screenshots/2026-10-24/market-mobile.png" alt="VOLT — Rynek mobile" width="320">
+
+[Uwagi o pochodzeniu i wymiarach obrazów](assets/screenshots/2026-10-24/README.md).
 
 ## Stan projektu
 
