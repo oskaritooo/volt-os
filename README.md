@@ -6,6 +6,8 @@
 
 **Strona projektu:** [volt-os.web.app](https://volt-os.web.app/)
 
+[Pomóż przetestować VOLT](https://github.com/oskaritooo/volt-os/discussions/1) · [Otwórz demo](https://volt-os.web.app/demo). Najpierw napisz, co ostatnio chciałeś sprawdzić o energii w domu.
+
 VOLT to rozwijany system, który łączy w jednym miejscu informacje z fotowoltaiki, ogrzewania, sieci energetycznej i urządzeń domowych.
 
 Celem projektu jest pokazanie użytkownikowi prostego obrazu tego, co dzieje się z energią w całym domu: ile energii jest produkowane, ile zużywane, ile kosztuje pobór z sieci i kiedy można wykorzystać energię lepiej.
